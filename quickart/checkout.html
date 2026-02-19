@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">ShopEasy</h1>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="Product.html">Products</a></li>
+                    <li><a href="cart.html">Cart</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CHECKOUT SECTION -->
+    <main>
+        <section class="checkout">
+            <div class="container checkout-container">
+
+                <!-- LEFT: FORM -->
+                <div class="checkout-form">
+                    <h2>Checkout</h2>
+
+                    <form>
+                        <h3>Shipping Information</h3>
+
+                        <label>Full Name</label>
+                        <input type="text" placeholder="John Doe">
+
+                        <label>Email</label>
+                        <input type="email" placeholder="john@example.com">
+
+                        <label>Address</label>
+                        <input type="text" placeholder="123 Street Name">
+
+                        <label>City</label>
+                        <input type="text">
+
+                        <label>Postal Code</label>
+                        <input type="text">
+
+                        <h3>Payment Details</h3>
+
+                        <label>Card Number</label>
+                        <input type="text" placeholder="1234 5678 9012 3456">
+
+                        <label>Expiry Date</label>
+                        <input type="text" placeholder="MM/YY">
+
+                        <label>CVV</label>
+                        <input type="password" placeholder="***">
+
+                        <button class="btn place-order">Place Order</button>
+                    </form>
+                </div>
+
+                <!-- RIGHT: ORDER SUMMARY -->
+                <div class="order-summary">
+                    <h3>Order Summary</h3>
+
+                    <p>Items: 3</p>
+                    <p>Subtotal: $129.97</p>
+                    <p>Shipping: $10.00</p>
+
+                    <hr>
+
+                    <p class="order-total">Total: $139.97</p>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
